@@ -25,6 +25,7 @@ const email = "keerthiroshan1512@gmail.com";
 const phone = "+91 9789403530";
 const githubUrl = "https://github.com/Keerthiroshan00";
 const linkedinUrl = "https://www.linkedin.com/in/keerthi-roshan-6595142b7/";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const navLinks = [
   { id: "home", label: "Home", href: "#home" },
@@ -293,7 +294,7 @@ export default function Home() {
         >
           <div className="portrait-circle">
             <Image
-              src="/keerthi.webp"
+              src={`${basePath}/keerthi.webp`}
               alt="Keerthi Roshan"
               fill
               priority
@@ -350,7 +351,7 @@ export default function Home() {
             <div className="about-visual">
               <div className="about-frame">
                 <Image
-                  src="/keerthi.webp"
+                  src={`${basePath}/keerthi.webp`}
                   alt="Keerthi Roshan in a developer workspace"
                   fill
                   sizes="(max-width: 760px) 80vw, 380px"
